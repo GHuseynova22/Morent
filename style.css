@@ -1,0 +1,776 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sen:wght@400..800&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6f7f9;
+}
+header {
+  background-color: #ffffff;
+}
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.morent {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border: 1px;
+  height: 124px;
+  width: 1440px;
+}
+
+.morent h1 {
+  color: #3563e9;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 150%;
+  width: 148px;
+  height: 44px;
+}
+.title img {
+  display: none;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  padding: 10px 15px;
+  border-radius: 10px;
+  width: 450px;
+  border: 1px solid #c3d4e966;
+  border-radius: 70px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  color: #596780;
+}
+.search-box i {
+  color: #596780;
+  gap: 64px;
+}
+.notification {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.notification i {
+  border: 1px solid #c3d4e966;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 90px;
+  color: #596780;
+}
+.filter-btn {
+  border: none;
+  color: #596780;
+}
+
+@media (max-width: 320px) {
+  .container {
+    width: 100%;
+    margin: 0 auto;
+    margin: 32px 24px;
+  }
+  .notification i {
+    display: none;
+  }
+  .notification img {
+    display: none;
+  }
+  .title {
+    display: flex;
+    gap: 191px;
+  }
+  .title img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .morent {
+    display: block;
+  }
+}
+
+/* Best platform section */
+.rental {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 32px;
+}
+.best {
+  background-color: #54a6ff;
+  width: 640px;
+  height: 410px;
+  border-radius: 10px;
+}
+.best h1 {
+  color: #ffffff;
+  width: 272px;
+  height: 98px;
+  font-weight: 600;
+  line-height: 150%;
+  margin: 24px;
+}
+.best p {
+  color: #ffffff;
+  width: 250px;
+  height: 48px;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -2%;
+  margin: 24px;
+  line-height: 150%;
+  margin-top: 16px;
+}
+.best .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #3563e9;
+  color: #ffffff;
+  width: 120px;
+  height: 44px;
+  border-radius: 4px;
+  padding: 20px;
+  gap: 8px;
+  border: 1px solid #3563e9;
+  margin: 24px;
+}
+
+.best .best-img img {
+  width: 406px;
+  height: 116px;
+  margin: 2px 1px 20px 187px;
+}
+.easyway {
+  background-color: #3563e9;
+  width: 640px;
+  height: 410px;
+  border-radius: 10px;
+}
+.easyway h1 {
+  color: #ffffff;
+  width: 272px;
+  height: 98px;
+  font-weight: 600;
+  line-height: 150%;
+  margin: 24px;
+}
+.easyway p {
+  color: #ffffff;
+  width: 230px;
+  height: 48px;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -2%;
+  margin: 24px;
+  line-height: 150%;
+  margin-top: 16px;
+}
+.easyway .btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #54a6ff;
+  color: #ffffff;
+  width: 120px;
+  height: 44px;
+  border-radius: 4px;
+  padding: 20px;
+  gap: 8px;
+  border: 1px solid #3563e9;
+  margin: 24px;
+}
+
+.easyway .best-img {
+  width: 340px;
+  height: 108px;
+  margin: 2px 1px 20px 187px;
+}
+
+@media (max-width: 320px) {
+  .easyway {
+    display: none;
+  }
+  .best {
+    width: 315px;
+    height: 255px;
+  }
+  .best h1 {
+    width: 240px;
+    height: 20px;
+    font-size: 16px;
+  }
+  .best p {
+    width: 216px;
+    height: 38px;
+    font-size: 12px;
+  }
+  .best .best-img img {
+    width: 196px;
+    height: 56px;
+    margin: 2px 1px 20px 100px;
+  }
+  .best .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #3563e9;
+    color: #ffffff;
+    width: 128px;
+    height: 44px;
+    border-radius: 4px;
+    padding: 20px;
+    gap: 8px;
+    border: 1px solid #3563e9;
+    margin: 24px;
+    font-size: 12px;
+  }
+}
+
+/*  Pick-Drop section  */
+
+.location {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 32px;
+  position: relative;
+}
+.location h2 {
+  color: #1a202c;
+}
+.location p {
+  color: #90a3bf;
+}
+.pick {
+  width: 582px;
+  height: 134px;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+.mark {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 2px;
+  margin-top: 24px;
+  margin: 20px;
+}
+.mark img {
+  height: 16px;
+  width: 16px;
+}
+.mark h2 {
+  font-size: 16px;
+  line-height: 150%;
+  width: 68px;
+  height: 20px;
+}
+.select {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  margin-top: 16px;
+  gap: 35px;
+  margin: 20px;
+}
+.select .title {
+  font-weight: 700;
+  font-size: 16px;
+  flex-direction: column;
+}
+
+.choose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.select .choose {
+  gap: 8px;
+}
+.select .choose .title {
+  width: 115px;
+  height: 25px;
+  font-weight: 500;
+  font-size: 16px;
+  margin-top: 8px;
+}
+.select .title h2 {
+  margin-right: 25px;
+}
+.select .titles h2 {
+  margin-right: 30px;
+}
+.select .choose i {
+  width: 14px;
+  height: 14px;
+}
+.drop {
+  width: 582px;
+  height: 134px;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+.arrows {
+  background-color: #3563e9;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.arrows span {
+  color: #ffffff;
+}
+
+.select .choose .mobile {
+  display: none;
+}
+
+@media (max-width: 320px) {
+  .select .choose .desk {
+    display: none;
+  }
+  .location {
+    flex-direction: column;
+  }
+  .pick {
+    width: 327px;
+    height: 120px;
+  }
+  .drop {
+    width: 327px;
+    height: 120px;
+  }
+  .mark {
+    width: 92px;
+    height: 20px;
+    margin-top: 16px;
+  }
+
+  .select .title {
+    width: 52px;
+    height: 44px;
+    gap: 4px;
+    flex-direction: column;
+    font-size: 16px;
+    /* margin: 0px; */
+  }
+  .select .choose .mobile {
+    width: 78px;
+    height: 16px;
+    gap: 8px;
+    display: flex;
+  }
+  .select .choose .mobile {
+    height: 16px;
+    font-size: 12px;
+    font-weight: 400;
+    gap: 4px;
+  }
+  .arrows {
+    width: 64px;
+    height: 64px;
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  .arrows:hover {
+    transform: scale(1.15);
+    box-shadow: 0 12px 30px rgba(53, 99, 233, 0.4);
+  }
+}
+
+/* Popular Car section */
+.car {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 36px;
+}
+.car h2 {
+  color: #90a3bf;
+  font-weight: 600;
+}
+.car button {
+  color: #3563e9;
+  background-color: #f6f7f9;
+  font-weight: 600;
+  width: 64px;
+  height: 24px;
+  border: none;
+  font-size: 16px;
+}
+.category {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.sport {
+  background-color: #ffffff;
+  width: 304px;
+  height: 410px;
+  border-radius: 10px;
+}
+.carsname {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 105px;
+}
+.carsname h1 {
+  margin-top: 24px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.carsname img {
+  margin-top: 25px;
+  margin-right: 24px;
+}
+.model {
+  color: #90a3bf;
+  font-weight: 700;
+  font-size: 14px;
+  margin-top: 4px;
+  margin-left: 20px;
+}
+.img {
+  margin-top: 64px;
+  width: 232px;
+  height: 72px;
+  margin-left: 20px;
+}
+.all {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 64px;
+}
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.about p {
+  color: #90a3bf;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 24px;
+  width: 116px;
+  height: 44px;
+  gap: 12px;
+}
+
+.price h1 {
+  font-weight: 700;
+  margin-left: 24px;
+}
+.price p {
+  color: #90a3bf;
+}
+
+.price .btn {
+  height: 44px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #3563e9;
+  background-color: #3563e9;
+  border-radius: 4px;
+  margin-bottom: 24px;
+}
+.price .btn button {
+  width: 76px;
+  height: 30px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #3563e9;
+  border: 1px solid #3563e9;
+}
+.prices {
+  margin-top: 20px;
+}
+.chance {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.chance .prices {
+  margin-bottom: 20px;
+}
+.chance .new {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.chance .old {
+  color: #90a3bf;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.btn {
+  height: 44px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #3563e9;
+  background-color: #3563e9;
+  border-radius: 4px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+.btn button {
+  width: 76px;
+  height: 30px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #3563e9;
+  border: 1px solid #3563e9;
+}
+@media (max-width: 320px) {
+  .car {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 180px;
+  }
+  .car h2 {
+    font-size: 14px;
+  }
+  .car button {
+    font-size: 12px;
+  }
+
+  .category {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .sport {
+    min-width: 90%;
+    scroll-snap-align: center;
+    padding: 12px;
+  }
+
+  .carsname h1 {
+    font-size: 16px;
+  }
+
+  .model h2 {
+    font-size: 12px;
+  }
+
+  .img {
+    width: 100%;
+    height: auto;
+    margin-top: 30px;
+  }
+
+  .all {
+    margin-top: 30px;
+    gap: 10px;
+  }
+
+  .about p {
+    font-size: 12px;
+  }
+
+  .price h1,
+  .new h1 {
+    font-size: 16px;
+  }
+
+  .btn button {
+    width: 65px;
+    height: 26px;
+    font-size: 11px;
+  }
+}
+
+/* Recomendation Car */
+
+.suv {
+  margin-left: 40px;
+  margin-top: 50px;
+  width: 224px;
+  height: 100px;
+}
+.category {
+  margin-top: 32px;
+}
+.carsnames {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 105px;
+}
+.carsnames h1 {
+  margin-top: 24px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-left: 15px;
+}
+
+.carsnames img {
+  margin-top: 25px;
+}
+.show {
+  margin-top: 64px;
+  margin-bottom: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 438px;
+}
+.show button {
+  background-color: #3563e9;
+  color: #ffffff;
+  width: 156px;
+  height: 44px;
+  border-radius: 4px;
+  gap: 8px;
+  border: none;
+}
+.show p {
+  color: #90a3bf;
+  font-weight: 500;
+}
+@media (max-width: 320px) {
+  .show {
+    gap: 49px;
+  }
+  .show button {
+    height: 36px;
+  }
+  .show p {
+    width: 54px;
+    height: 24px;
+    display: flex;
+  }
+}
+/* Footer */
+
+.footer {
+  background-color: #ffffff;
+  height: 350px;
+}
+.logo {
+  margin-left: 64px;
+}
+.business {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.business .logo h1 {
+  color: #3563e9;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 150%;
+  width: 148px;
+  height: 44px;
+}
+.logo p {
+  color: #13131399;
+  width: 292px;
+  height: 48px;
+  line-height: 150%;
+  font-weight: 500;
+  margin-top: 16px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.title .join {
+  margin-right: 64px;
+}
+.title .join h1 {
+  font-weight: 600;
+  font-size: 20px;
+  color: #1a202c;
+  margin-bottom: 24px;
+  margin-top: 80px;
+}
+ul {
+  list-style: none;
+}
+li a {
+  text-decoration: none;
+}
+.title .join a {
+  color: #13131399;
+}
+.title .join li {
+  margin-bottom: 10px;
+  width: 152px;
+  height: 20px;
+}
+.footer-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 36px;
+  margin-bottom: 25px;
+}
+.date {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 60px;
+}
+
+.terms {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  margin-right: 60px;
+}
+@media (max-width: 320px) {
+.business {
+  display: flex;
+}
+}
